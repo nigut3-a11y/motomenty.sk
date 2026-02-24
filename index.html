@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>motomenty.sk - Moto oblecenie, prilby, doplnky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Roboto+Condensed:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top utility bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <div class="utility-left">
+        <a href="#" class="utility-link"><i class="fas fa-phone"></i> +421 412 028 932</a>
+        <span class="utility-sep">|</span>
+        <a href="#" class="utility-link">Predajne</a>
+        <span class="utility-sep">|</span>
+        <a href="#" class="utility-link">Blog</a>
+      </div>
+      <div class="utility-right">
+        <div class="currency-selector">
+          <span>EUR &euro;</span>
+        </div>
+        <a href="#" class="utility-link"><i class="fas fa-user"></i> Prihlasenie</a>
+        <a href="#" class="utility-link"><i class="fas fa-heart"></i> Oblubene</a>
+        <a href="#" class="utility-link"><i class="fas fa-exchange-alt"></i> Porovnanie</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header: Logo + Search + Cart -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-moto">moto</span><span class="logo-zem">menty</span><span class="logo-sk">.sk</span>
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Hladat medzi 30 000+ produktmi..." class="search-input">
+        <button class="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-label">Kosik</span>
+          <span class="cart-badge">0</span>
+        </a>
+      </div>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Navigation -->
+  <nav class="main-nav" id="mainNav">
+    <div class="container nav-inner">
+      <ul class="nav-list">
+        <li class="nav-item has-dropdown">
+          <a href="#"><i class="fas fa-tshirt"></i> Moto oblecenie</a>
+          <div class="dropdown">
+            <div class="dropdown-col">
+              <h4>Bundy</h4>
+              <a href="#">Kozene bundy</a>
+              <a href="#">Textilne bundy</a>
+              <a href="#">Letne bundy</a>
+              <a href="#">Zimne bundy</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Nohavice</h4>
+              <a href="#">Kozene nohavice</a>
+              <a href="#">Textilne nohavice</a>
+              <a href="#">Dzinsy</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Rukavice</h4>
+              <a href="#">Letne rukavice</a>
+              <a href="#">Zimne rukavice</a>
+              <a href="#">Cestovne rukavice</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Obuv</h4>
+              <a href="#">Cestovne cizmy</a>
+              <a href="#">Sportove cizmy</a>
+              <a href="#">Motocyklove topanky</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#"><i class="fas fa-helmet-safety"></i> Prilby</a>
+          <div class="dropdown">
+            <div class="dropdown-col">
+              <h4>Typ prilby</h4>
+              <a href="#">Integralky</a>
+              <a href="#">Vyklopne</a>
+              <a href="#">Jet / Otvorene</a>
+              <a href="#">Crossove</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Znacky</h4>
+              <a href="#">MT Helmets</a>
+              <a href="#">Airoh</a>
+              <a href="#">Nolan</a>
+              <a href="#">LS2</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#"><i class="fas fa-wrench"></i> Moto prislusenstvo</a>
+          <div class="dropdown">
+            <div class="dropdown-col">
+              <h4>Elektronika</h4>
+              <a href="#">Intercom systemy</a>
+              <a href="#">GPS navigacie</a>
+              <a href="#">Kamery</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Bezpecnost</h4>
+              <a href="#">Zamky na moto</a>
+              <a href="#">Alarmy</a>
+              <a href="#">Retaze</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Udrzba</h4>
+              <a href="#">Oleje</a>
+              <a href="#">Citiace prostriedky</a>
+              <a href="#">Naradie</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#"><i class="fas fa-cogs"></i> Moto diely</a>
+          <div class="dropdown">
+            <div class="dropdown-col">
+              <h4>Diely</h4>
+              <a href="#">Baterie</a>
+              <a href="#">Brzdy</a>
+              <a href="#">Filtre</a>
+              <a href="#">Retaze a remenice</a>
+              <a href="#">Svetla</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a href="#"><i class="fas fa-gift"></i> Darceky</a></li>
+        <li class="nav-item nav-highlight"><a href="#"><i class="fas fa-tags"></i> Vypredaj</a></li>
+        <li class="nav-item nav-new"><a href="#"><i class="fas fa-star"></i> Novinky</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Banner / Carousel -->
+  <section class="hero-carousel">
+    <div class="carousel-track" id="carouselTrack">
+      <div class="carousel-slide active" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a0000 50%, #330000 100%);">
+        <div class="container slide-content">
+          <div class="slide-text">
+            <span class="slide-badge">Zaruka spokojnosti</span>
+            <h2>100 dni na vratenie</h2>
+            <p>Nakupujte bez obavy. Tovar mozete vratit do 100 dni od zakupenia.</p>
+            <a href="#" class="slide-btn">Viac informacii</a>
+          </div>
+          <div class="slide-image">
+            <i class="fas fa-shield-halved slide-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-slide" style="background: linear-gradient(135deg, #1a0000 0%, #d50000 100%);">
+        <div class="container slide-content">
+          <div class="slide-text">
+            <span class="slide-badge">Novinka 2026</span>
+            <h2>Jarny vypredaj az -40%</h2>
+            <p>Vyuzite neuveritelne zlavy na moto oblecenie a prislusenstvo.</p>
+            <a href="#" class="slide-btn">Nakupovat</a>
+          </div>
+          <div class="slide-image">
+            <i class="fas fa-percent slide-icon"></i>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-slide" style="background: linear-gradient(135deg, #000000 0%, #8b0000 100%);">
+        <div class="container slide-content">
+          <div class="slide-text">
+            <span class="slide-badge">Mobilna aplikacia</span>
+            <h2>Stiahnite si nasu appku</h2>
+            <p>Nakupujte pohodlne z mobilu. K dispozicii pre Android aj iOS.</p>
+            <a href="#" class="slide-btn">Stiahnut</a>
+          </div>
+          <div class="slide-image">
+            <i class="fas fa-mobile-screen-button slide-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-prev" id="carouselPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="carousel-next" id="carouselNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="carousel-dots" id="carouselDots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- Benefits Bar -->
+  <section class="benefits-bar">
+    <div class="container benefits-inner">
+      <div class="benefit">
+        <i class="fas fa-gift"></i>
+        <div>
+          <strong>Darcek zadarmo</strong>
+          <span>Pri objednavke nad 80 &euro;</span>
+        </div>
+      </div>
+      <div class="benefit">
+        <i class="fas fa-truck-fast"></i>
+        <div>
+          <strong>Doprava zadarmo</strong>
+          <span>Pri objednavke nad 39 &euro;</span>
+        </div>
+      </div>
+      <div class="benefit">
+        <i class="fas fa-rotate-left"></i>
+        <div>
+          <strong>100 dni na vratenie</strong>
+          <span>Zaruka spokojnosti</span>
+        </div>
+      </div>
+      <div class="benefit">
+        <i class="fas fa-headset"></i>
+        <div>
+          <strong>Zakaznicka podpora</strong>
+          <span>Po-Pia 8:00 - 16:00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Tiles -->
+  <section class="categories-section">
+    <div class="container">
+      <h2 class="section-title">Nakupovat podla kategorie</h2>
+      <div class="categories-grid">
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #0a0a0a, #2a0000);">
+          <i class="fas fa-jacket"></i>
+          <div class="cat-icon"><i class="fas fa-tshirt"></i></div>
+          <h3>Moto bundy</h3>
+          <span>320+ produktov</span>
+        </a>
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #1a0000, #d50000);">
+          <div class="cat-icon"><i class="fas fa-helmet-safety"></i></div>
+          <h3>Prilby</h3>
+          <span>250+ produktov</span>
+        </a>
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #111, #3a0000);">
+          <div class="cat-icon"><i class="fas fa-mitten"></i></div>
+          <h3>Rukavice</h3>
+          <span>180+ produktov</span>
+        </a>
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #d50000, #8b0000);">
+          <div class="cat-icon"><i class="fas fa-shoe-prints"></i></div>
+          <h3>Obuv</h3>
+          <span>150+ produktov</span>
+        </a>
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #2a0000, #0a0a0a);">
+          <div class="cat-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Moto diely</h3>
+          <span>500+ produktov</span>
+        </a>
+        <a href="#" class="category-tile" style="background: linear-gradient(135deg, #0a0a0a, #b00000);">
+          <div class="cat-icon"><i class="fas fa-walkie-talkie"></i></div>
+          <h3>Elektronika</h3>
+          <span>90+ produktov</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products-section">
+    <div class="container">
+      <h2 class="section-title">Vybrane pre vas</h2>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <div class="product-badge sale">-25%</div>
+          <div class="product-image">
+            <i class="fas fa-motorcycle"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">RSA</span>
+            <h3 class="product-name">Kozena bunda RSA Turismo</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(23)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-old">199,90 &euro;</span>
+              <span class="price-current">149,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge new">Novinka</div>
+          <div class="product-image">
+            <i class="fas fa-helmet-safety"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">MT Helmets</span>
+            <h3 class="product-name">Prilba MT Thunder 4 SV</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(47)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">129,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <i class="fas fa-walkie-talkie"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Sena</span>
+            <h3 class="product-name">Intercom Sena 50S Mesh 2.0</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(89)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">349,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge sale">-30%</div>
+          <div class="product-image">
+            <i class="fas fa-shoe-prints"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Rebelhorn</span>
+            <h3 class="product-name">Topanky Rebelhorn Rio</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(15)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-old">119,90 &euro;</span>
+              <span class="price-current">83,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <i class="fas fa-mitten"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Shima</span>
+            <h3 class="product-name">Rukavice Shima ST-3</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(32)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">69,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge sale">-20%</div>
+          <div class="product-image">
+            <i class="fas fa-tshirt"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Revit</span>
+            <h3 class="product-name">Bunda Revit Sand 4 H2O</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(56)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-old">379,90 &euro;</span>
+              <span class="price-current">303,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <i class="fas fa-oil-can"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Motul</span>
+            <h3 class="product-name">Olej Motul 7100 10W-40 4L</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(112)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">42,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge new">Novinka</div>
+          <div class="product-image">
+            <i class="fas fa-lock"></i>
+          </div>
+          <div class="product-info">
+            <span class="product-brand">Abus</span>
+            <h3 class="product-name">Zamok Abus Granit Detecto 8077</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(28)</span>
+            </div>
+            <div class="product-price">
+              <span class="price-current">159,90 &euro;</span>
+            </div>
+            <div class="product-stock in-stock"><i class="fas fa-check"></i> Skladom</div>
+          </div>
+          <button class="add-to-cart"><i class="fas fa-cart-plus"></i> Do kosika</button>
+        </div>
+
+      </div>
+      <div class="products-more">
+        <a href="#" class="btn-outline">Zobrazit vsetky produkty <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Section -->
+  <section class="brands-section">
+    <div class="container">
+      <h2 class="section-title">Objavte vsetky znacky</h2>
+      <div class="brands-grid">
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">RSA</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Rebelhorn</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Revit</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Shima</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">MT Helmets</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Street Racer</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Rilax</div>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo-placeholder">Sena</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="reviews-header">
+        <div class="reviews-score">
+          <span class="score-number">4.9</span>
+          <div class="score-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <span class="score-count">19 586 hodnoteni</span>
+        </div>
+        <h2>Co hovoria nasi zakaznici</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Rychle dodanie, kvalitne produkty. Bunda sedi perfektne. Urcite nakupim znova!"</p>
+          <span class="review-author">- Martin K.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Super e-shop, siroke vyber prilb. Komunikacia a podpora na jednotku."</p>
+          <span class="review-author">- Jana S.</span>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>"Vyuzil som 100 dnovu garanciu, bezproblemove vratenie. Odporucam kazdemu motorkaru!"</p>
+          <span class="review-author">- Peter M.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="container newsletter-inner">
+      <div class="newsletter-text">
+        <h2>Nezmeskajte ziadnu akciu!</h2>
+        <p>Prihlaste sa na odber noviniek a ziskajte zlavu 5% na prvu objednavku.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Vas e-mail" class="newsletter-input">
+        <button type="submit" class="newsletter-btn">Odoslat</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Informacie</h4>
+        <a href="#">O nas</a>
+        <a href="#">Obchodne podmienky</a>
+        <a href="#">Ochrana osobnych udajov</a>
+        <a href="#">Reklamacny poriadok</a>
+        <a href="#">Zaruka 100 dni na vratenie</a>
+      </div>
+      <div class="footer-col">
+        <h4>Clanky</h4>
+        <a href="#">Kariera</a>
+        <a href="#">Ako vybrat prilbu</a>
+        <a href="#">Ako vybrat bundu</a>
+        <a href="#">Tipy pre jazdu</a>
+        <a href="#">Novinky a trendy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Predajne</h4>
+        <a href="#">Bratislava</a>
+        <a href="#">Kosice</a>
+        <a href="#">Zilina</a>
+        <a href="#">Banska Bystrica</a>
+        <a href="#">Presov</a>
+        <a href="#">Nitra</a>
+        <a href="#">Trencin</a>
+        <a href="#">Trnava</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <p><i class="fas fa-phone"></i> +421 412 028 932</p>
+        <p><i class="fas fa-envelope"></i> info@motomenty.sk</p>
+        <p><i class="fas fa-clock"></i> Po-Pia: 8:00 - 16:00</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div class="footer-countries">
+          <span class="country-flag active">SK</span>
+          <span class="country-flag">CZ</span>
+          <span class="country-flag">PL</span>
+          <span class="country-flag">HU</span>
+          <span class="country-flag">DE</span>
+          <span class="country-flag">AT</span>
+          <span class="country-flag">FR</span>
+          <span class="country-flag">IT</span>
+        </div>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-apple-pay"></i>
+          <i class="fab fa-google-pay"></i>
+        </div>
+        <p class="copyright">&copy; 2026 motomenty.sk - Vsetky prava vyhradene</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Carousel
+    const track = document.getElementById('carouselTrack');
+    const slides = track.querySelectorAll('.carousel-slide');
+    const dots = document.querySelectorAll('.dot');
+    let currentSlide = 0;
+    let autoPlay;
+
+    function goToSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+
+    document.getElementById('carouselPrev').addEventListener('click', () => { goToSlide(currentSlide - 1); resetAutoPlay(); });
+    document.getElementById('carouselNext').addEventListener('click', () => { goToSlide(currentSlide + 1); resetAutoPlay(); });
+    dots.forEach(dot => dot.addEventListener('click', () => { goToSlide(parseInt(dot.dataset.index)); resetAutoPlay(); }));
+
+    function resetAutoPlay() {
+      clearInterval(autoPlay);
+      autoPlay = setInterval(() => goToSlide(currentSlide + 1), 5000);
+    }
+    resetAutoPlay();
+
+    // Mobile menu
+    const menuToggle = document.getElementById('mobileMenuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+
+    // Dropdown on mobile
+    document.querySelectorAll('.nav-item.has-dropdown > a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        if (window.innerWidth <= 992) {
+          e.preventDefault();
+          this.parentElement.classList.toggle('dropdown-open');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
